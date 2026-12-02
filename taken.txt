@@ -1,1 +1,1 @@
-hdntl=exp=1793826930~acl=%2fvariant%2fv1blackout%2fvcg-01-d%2f*~data=hdntl~hmac=86bb4dab4965edbb17cf9c68e7ec9c4968aa12755d013277de1be6a272599bff
+hdntl=exp=1796246135~acl=*%2fchannel(vcg-01-ch-hd-03)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=2fc1563bb3da902a0e4a090a3a61cfbcaf6ba3e6d10d1089b2e4bfc4c51ba7c5
