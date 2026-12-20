@@ -1,1 +1,1 @@
-hdntl=exp=1797771056~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=40fc4e743825c51c948802a7fd3f5bada3f8c0fd498a933aedb6dd106121b7ae
+hdntl=exp=1797771335~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=e02091024469a2b99e400c14e3943bc12ff52ff23fbeb0aa5b5f34dd19cd90e5
